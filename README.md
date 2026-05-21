@@ -13,6 +13,10 @@ Projede üç temel mimari kullanılmıştır:
 
 ## 3. Sonuçlar ve Grafikler
 Gerçekleştirilen çoklu algoritma navigasyon testleri sonucunda A*, Dijkstra, RRT, RRT* ve PRM algoritmalarının, engeller arasından başarılı bir şekilde hedefe ulaşan referans rotalar türettiği gözlemlenmiştir. EKF sensör füzyonu algoritması, simülasyondaki stokastik gürültüye rağmen gerçek konum (X, Y) ve baş açısı ile yüksek oranda örtüşen kararlı filtre tahminleri sunmuştur. 
+<img width="1600" height="794" alt="image" src="https://github.com/user-attachments/assets/72c97211-0b76-4b4d-90ce-c0788f9cb83d" />
+<img width="1600" height="596" alt="WhatsApp Image 2026-05-21 at 21 02 37" src="https://github.com/user-attachments/assets/cab2525f-27eb-4596-8926-6e09aabd6b23" />
+<img width="1600" height="991" alt="WhatsApp Image 2026-05-21 at 21 03 45" src="https://github.com/user-attachments/assets/a1ee8e4c-1419-4358-b5cd-64547f5fae9d" />
+<img width="1425" height="1136" alt="WhatsApp Image 2026-05-21 at 21 04 30" src="https://github.com/user-attachments/assets/38115770-3ebe-491e-b068-517ac8eb3161" />
 
 *(Not: Simülasyondaki grafikler kodu çalıştırdığınızda otomatik olarak oluşturulmaktadır. Görsel çıktılar ayrıca depoda yer almaktadır.)*
 
